@@ -1,0 +1,1 @@
+Balaji CSV-Only AI Question Answering Project\nRun main.py in Python or Google Colab. Upload a CSV with Question and Answer columns.\n
